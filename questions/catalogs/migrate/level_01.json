@@ -1,0 +1,149 @@
+[
+  {
+    "en_word": "passport",
+    "fa_word": "گذرنامه",
+    "en_sentence": "Show passport",
+    "fa_sentence": "گذرنامه نشان بده",
+    "en_meaning": "official travel document"
+  },
+  {
+    "en_word": "visa",
+    "fa_word": "ویزا",
+    "en_sentence": "Get a visa",
+    "fa_sentence": "یک ویزا بگیر",
+    "en_meaning": "permission to enter country"
+  },
+  {
+    "en_word": "ticket",
+    "fa_word": "بلیت",
+    "en_sentence": "Buy a ticket",
+    "fa_sentence": "یک بلیت بخر",
+    "en_meaning": "paper for travel"
+  },
+  {
+    "en_word": "airport",
+    "fa_word": "فرودگاه",
+    "en_sentence": "Go to the airport",
+    "fa_sentence": "به فرودگاه برو",
+    "en_meaning": "place for flights"
+  },
+  {
+    "en_word": "flight",
+    "fa_word": "پرواز",
+    "en_sentence": "Have a good flight",
+    "fa_sentence": "پرواز خوبی داشه باش",
+    "en_meaning": "journey by plane"
+  },
+  {
+    "en_word": "border",
+    "fa_word": "مرز",
+    "en_sentence": "Cross border",
+    "fa_sentence": "مرز را رد کن",
+    "en_meaning": "line between countries"
+  },
+  {
+    "en_word": "country",
+    "fa_word": "کشور",
+    "en_sentence": "Enter country",
+    "fa_sentence": "وارد کشور شو",
+    "en_meaning": "nation or state"
+  },
+  {
+    "en_word": "city",
+    "fa_word": "شهر",
+    "en_sentence": "Beautiful city",
+    "fa_sentence": "شهر زیبا",
+    "en_meaning": "large town"
+  },
+  {
+    "en_word": "language",
+    "fa_word": "زبان",
+    "en_sentence": "Learn a new language",
+    "fa_sentence": "یک زبان یاد جدید بگیر",
+    "en_meaning": "system of communication"
+  },
+  {
+    "en_word": "bag",
+    "fa_word": "کیف",
+    "en_sentence": "Pack bag",
+    "fa_sentence": "کیف را جمع کن",
+    "en_meaning": "thing for carrying items"
+  },
+  {
+    "en_word": "home",
+    "fa_word": "خانه",
+    "en_sentence": "Leave home",
+    "fa_sentence": "خانه را ترک کن",
+    "en_meaning": "place where you live"
+  },
+  {
+    "en_word": "move",
+    "fa_word": "جابجایی",
+    "en_sentence": "Plan to move",
+    "fa_sentence": "جابجایی برنامه‌ ریزی کن",
+    "en_meaning": "change place to live"
+  },
+  {
+    "en_word": "family",
+    "fa_word": "خانواده",
+    "en_sentence": "Bring your family",
+    "fa_sentence": "خانوادت را بیار",
+    "en_meaning": "parents and children"
+  },
+  {
+    "en_word": "friend",
+    "fa_word": "دوست",
+    "en_sentence": "Meet a friend",
+    "fa_sentence": "یک دوست ملاقات کن",
+    "en_meaning": "close companion"
+  },
+  {
+    "en_word": "map",
+    "fa_word": "نقشه",
+    "en_sentence": "Check the map",
+    "fa_sentence": "نقشه رو بررسی کن",
+    "en_meaning": "drawing of places"
+  },
+  {
+    "en_word": "address",
+    "fa_word": "آدرس",
+    "en_sentence": "Write the address",
+    "fa_sentence": "آدرس رو بنویس",
+    "en_meaning": "location of place"
+  },
+  {
+    "en_word": "hotel",
+    "fa_word": "هتل",
+    "en_sentence": "Book a hotel",
+    "fa_sentence": "یک هتل رزرو کن",
+    "en_meaning": "place to stay"
+  },
+  {
+    "en_word": "food",
+    "fa_word": "غذا",
+    "en_sentence": "Buy food",
+    "fa_sentence": "غذا بخر",
+    "en_meaning": "what people eat"
+  },
+  {
+    "en_word": "job",
+    "fa_word": "شغل",
+    "en_sentence": "Find a job",
+    "fa_sentence": "یک شغل پیدا کن",
+    "en_meaning": "regular paid work"
+  },
+  {
+    "en_word": "school",
+    "fa_word": "مدرسه",
+    "en_sentence": "Join the school",
+    "fa_sentence": "به مدرسه برو",
+    "en_meaning": "place to study"
+  },
+  {
+    "en_word": "doctor",
+    "fa_word": "دکتر",
+    "en_sentence": "Visit a doctor",
+    "fa_sentence": "به یک دکتر مراجعه کن",
+    "en_meaning": "medical professional"
+  }
+]

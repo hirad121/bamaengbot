@@ -1,0 +1,49 @@
+# _____________________PostgreSQL (DEV)_____________________
+
+services:
+  db:
+    image: postgres:15
+    container_name: postgres_local_19
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-devlocalonly}
+      POSTGRES_DB: bamabot
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d bamabot"]
+      interval: 5s
+      retries: 10
+      start_period: 10s
+      timeout: 5s
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: telegrambot-app-01
+    container_name: telegrambot_app_19
+    ports:
+      - "8081:8081"
+    volumes:
+      - .:/app
+      - ${APPDATA}\gcloud\application_default_credentials.json:/root/.config/gcloud/application_default_credentials.json:ro
+    environment:
+      MODE: dev
+      DB_TYPE: postgres
+      DB_DSN: postgresql://postgres:${POSTGRES_PASSWORD:-devlocalonly}@db:5432/bamabot
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN}
+      ELEVENLABS_API_KEY: ${ELEVENLABS_API_KEY}
+      PYTHONUNBUFFERED: 1
+      TZ: UTC
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: always
+volumes:
+  postgres_data:
+
+

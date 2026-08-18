@@ -1,0 +1,149 @@
+[
+  {
+    "en_word": "attach",
+    "fa_word": "پیوست/متصل کردن",
+    "en_sentence": "Attach the required documents",
+    "fa_sentence": "مدارک لازم را به هم متصل کن",
+    "en_meaning": "Add as a file"
+  },
+  {
+    "en_word": "edit",
+    "fa_word": "ویرایش کردن",
+    "en_sentence": "Edit the form now",
+    "fa_sentence": "فرم را الآن ویرایش کن",
+    "en_meaning": "Make changes to improve"
+  },
+  {
+    "en_word": "delete",
+    "fa_word": "حذف کردن",
+    "en_sentence": "Delete the old file",
+    "fa_sentence": "فایل قدیمی را حذف کن",
+    "en_meaning": "Remove it from the list"
+  },
+  {
+    "en_word": "office",
+    "fa_word": "اداره",
+    "en_sentence": "Go to the office",
+    "fa_sentence": "به اداره برو",
+    "en_meaning": "a place of work"
+  },
+  {
+    "en_word": "text",
+    "fa_word": "پیامک زدن",
+    "en_sentence": "Text me the address",
+    "fa_sentence": "آدرس را برایم پیامک کن",
+    "en_meaning": "Send a message by phone"
+  },
+  {
+    "en_word": "bosses",
+    "fa_word": "رؤسا",
+    "en_sentence": "Two bosses met",
+    "fa_sentence": "دو رئیس ملاقات کردند",
+    "en_meaning": "more than one person in charge"
+  },
+  {
+    "en_word": "lend",
+    "fa_word": "قرض دادن",
+    "en_sentence": "Can you lend cash",
+    "fa_sentence": "می‌توانی پول قرض بدهی",
+    "en_meaning": "Give something for a short time"
+  },
+  {
+    "en_word": "hire",
+    "fa_word": "استخدام کردن",
+    "en_sentence": "We plan to hire",
+    "fa_sentence": "قصد داریم استخدام کنیم",
+    "en_meaning": "Bring someone on for a job"
+  },
+  {
+    "en_word": "gather",
+    "fa_word": "جمع شدن",
+    "en_sentence": "Friends gather after work",
+    "fa_sentence": "دوستان بعد از کار جمع می‌شوند",
+    "en_meaning": "Come together as a group"
+  },
+  {
+    "en_word": "browse",
+    "fa_word": "مرور کردن",
+    "en_sentence": "Browse the product catalog",
+    "fa_sentence": "کاتالوگ محصولات را مرور کن",
+    "en_meaning": "Look casually through the items"
+  },
+  {
+    "en_word": "office work",
+    "fa_word": "کار اداری",
+    "en_sentence": "Do office work today",
+    "fa_sentence": "امروز کار اداری انجام بده",
+    "en_meaning": "tasks done at the workplace"
+  },
+  {
+    "en_word": "colleague",
+    "fa_word": "همکار",
+    "en_sentence": "Meet your colleague",
+    "fa_sentence": "با همکار ملاقات کن",
+    "en_meaning": "a person you work with"
+  },
+  {
+    "en_word": "staff",
+    "fa_word": "کارکنان",
+    "en_sentence": "Call the staff",
+    "fa_sentence": "کارکنان را صدا کن",
+    "en_meaning": "the employees in a company"
+  },
+  {
+    "en_word": "client",
+    "fa_word": "مشتری",
+    "en_sentence": "Call the client",
+    "fa_sentence": "مشتری را صدا کن",
+    "en_meaning": "a person who buys a service"
+  },
+  {
+    "en_word": "project",
+    "fa_word": "پروژه",
+    "en_sentence": "Start new project",
+    "fa_sentence": "پروژه جدید شروع کن",
+    "en_meaning": "a planned work goal"
+  },
+  {
+    "en_word": "boss's room",
+    "fa_word": "اتاق رئیس",
+    "en_sentence": "Enter boss's room now",
+    "fa_sentence": "وارد اتاق رئیس شو",
+    "en_meaning": "the room of the person in charge"
+  },
+  {
+    "en_word": "split",
+    "fa_word": "تقسیم کردن",
+    "en_sentence": "Let’s split the bill",
+    "fa_sentence": "بیایید صورت‌حساب را تقسیم کنیم",
+    "en_meaning": "Divide into equal parts"
+  },
+  {
+    "en_word": "swap",
+    "fa_word": "تعویض کردن",
+    "en_sentence": "Can we swap seats",
+    "fa_sentence": "می‌توانیم صندلی‌ها را عوض کنیم",
+    "en_meaning": "Exchange one for another"
+  },
+  {
+    "en_word": "emailing",
+    "fa_word": "ایمیل زدن",
+    "en_sentence": "Keep emailing clients",
+    "fa_sentence": "به مشتریان ایمیل بزن",
+    "en_meaning": "sending email messages"
+  },
+  {
+    "en_word": "office hours",
+    "fa_word": "ساعت اداری",
+    "en_sentence": "office hours ends now",
+    "fa_sentence": "ساعت اداری تمام شد",
+    "en_meaning": "the working hours of the workplace"
+  },
+  {
+    "en_word": "shorten",
+    "fa_word": "کوتاه کردن",
+    "en_sentence": "Shorten the meeting agenda",
+    "fa_sentence": "دستور جلسه را کوتاه کن",
+    "en_meaning": "Make something shorter"
+  }
+]

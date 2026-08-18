@@ -1,0 +1,44 @@
+[
+  {
+    "fa_sentence": "من معلم هستم",
+    "en_question": "I ___ a teacher",
+    "correct": "I am a teacher",
+    "distractors": ["I is a teacher", "I are a teacher", "I be a teacher"],
+    "grammar_point": "to be - present simple"
+  },
+  {
+    "fa_sentence": "او دانش آموز است",
+    "en_question": "He ___ a student",
+    "correct": "He is a student",
+    "distractors": ["He am a student", "He are a student", "He be a student"],
+    "grammar_point": "to be - present simple"
+  },
+  {
+    "fa_sentence": "آن‌ها خوشحال هستند",
+    "en_question": "They ___ happy",
+    "correct": "They are happy",
+    "distractors": ["They is happy", "They am happy", "They be happy"],
+    "grammar_point": "to be - present simple"
+  },
+  {
+    "fa_sentence": "من خسته هستم",
+    "en_question": "I ___ tired",
+    "correct": "I am tired",
+    "distractors": ["I is tired", "I are tired", "I be tired"],
+    "grammar_point": "to be - present simple"
+  },
+  {
+    "fa_sentence": "او پزشک است",
+    "en_question": "She ___ a doctor",
+    "correct": "She is a doctor",
+    "distractors": ["She am a doctor", "She are a doctor", "She be a doctor"],
+    "grammar_point": "to be - present simple"
+  },
+  {
+    "fa_sentence": "شما آماده هستید",
+    "en_question": "You ___ ready",
+    "correct": "You are ready",
+    "distractors": ["You is ready", "You am ready", "You be ready"],
+    "grammar_point": "to be - present simple"
+  }
+]

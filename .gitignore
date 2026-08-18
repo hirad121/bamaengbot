@@ -1,0 +1,78 @@
+# ─────────── Python cache and build files ───────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.pyo
+
+# ─────────── Virtual environments ───────────
+venv/
+.venv/
+env/
+venv-clean-tbot/
+ENV/
+env.bak/
+
+# ─────────── Local Databases ───────────
+*.db
+*.sqlite3
+db/*.db
+data/
+instance/
+
+# ─────────── Environment and Secrets ───────────
+.env
+.env.*
+.envrc
+*.pem
+*.p12
+key.json
+application_default_credentials.json
+
+# ─────────── Development & Editor Settings ───────────
+.vscode/
+.idea/
+*.code-workspace
+
+# ─────────── Logs and temporary files ───────────
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# ─────────── OS-generated files ───────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─────────── Docker related ───────────
+# Ignore local Docker build artifacts
+.dockerignore
+Dockerfile.dev
+docker-compose.override.yml
+**/postgres_data/
+**/__docker_cache__/
+
+# ─────────── Test and coverage ───────────
+.coverage
+coverage.xml
+htmlcov/
+pytest_cache/
+
+# ─────────── Reports and exports ───────────
+*.csv
+*.xlsx
+*.pdf
+*.rtf
+*.zip
+exports/
+backups/
+
+# ─────────── Custom project scripts ───────────
+update_member.py
+start_dev.sh
+
+# ─────────── Git metadata ───────────
+# Keep .git — do not ignore unless zipping entire repo
+# .git

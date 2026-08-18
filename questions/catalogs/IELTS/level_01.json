@@ -1,0 +1,149 @@
+[
+  {
+    "en_word": "parent",
+    "fa_word": "والد",
+    "en_sentence": "Ask a parent for help",
+    "fa_sentence": "از یکی از والدین کمک بخواه",
+    "en_meaning": "mother or father"
+  },
+  {
+    "en_word": "fatherhood",
+    "fa_word": "پدری",
+    "en_sentence": "He embraces fatherhood with love",
+    "fa_sentence": "او پدری را با عشق می‌پذیرد",
+    "en_meaning": "state of being a father"
+  },
+  {
+    "en_word": "motherhood",
+    "fa_word": "مادری",
+    "en_sentence": "She cherishes motherhood every day",
+    "fa_sentence": "او مادری را هر روز گرامی می‌دارد",
+    "en_meaning": "state of being a mother"
+  },
+  {
+    "en_word": "brotherhood",
+    "fa_word": "برادری",
+    "en_sentence": "Brotherhood builds trust and unity",
+    "fa_sentence": "برادری اعتماد و همبستگی می‌سازد",
+    "en_meaning": "friendship among brothers or people"
+  },
+  {
+    "en_word": "connection",
+    "fa_word": "ارتباط",
+    "en_sentence": "Maintain a strong connection daily",
+    "fa_sentence": "هر روز ارتباطِ قوی را حفظ کن",
+    "en_meaning": "link between people or things"
+  },
+  {
+    "en_word": "relation",
+    "fa_word": "رابطه",
+    "en_sentence": "Explain the relation between ideas",
+    "fa_sentence": "ارتباطِ بینِ ایده‌ها را توضیح بده",
+    "en_meaning": "way things are connected"
+  },
+  {
+    "en_word": "sibling",
+    "fa_word": "خواهر یا برادر",
+    "en_sentence": "Help your sibling with chores",
+    "fa_sentence": "به خواهرت یا برادرت در کارها کمک کن",
+    "en_meaning": "brother or sister"
+  },
+  {
+    "en_word": "teenager",
+    "fa_word": "نوجوان",
+    "en_sentence": "Guide the teenager with patience",
+    "fa_sentence": "نوجوان را با صبر راهنمایی کن",
+    "en_meaning": "person aged thirteen to nineteen"
+  },
+  {
+    "en_word": "nature",
+    "fa_word": "طبیعت",
+    "en_sentence": "Respect the nature and protect it",
+    "fa_sentence": "به طبیعت احترام بگذار و از آن محافظت کن",
+    "en_meaning": "the natural world"
+  },
+  {
+    "en_word": "bond",
+    "fa_word": "پیوند",
+    "en_sentence": "Strengthen the bond through honesty",
+    "fa_sentence": "پیوند را با صداقت تقویت کن",
+    "en_meaning": "strong link or tie"
+  },
+  {
+    "en_word": "conflict",
+    "fa_word": "تعارض/اختلاف",
+    "en_sentence": "Resolve conflict with calm talk",
+    "fa_sentence": "تعارض/اختلاف را با گفت‌وگوی آرام حل کن",
+    "en_meaning": "serious disagreement"
+  },
+  {
+    "en_word": "ties",
+    "fa_word": "روابط",
+    "en_sentence": "Maintain family ties during distance",
+    "fa_sentence": "در دوری روابطِ خانوادگی را حفظ کن",
+    "en_meaning": "connections with people or places"
+  },
+  {
+    "en_word": "upbringing",
+    "fa_word": "تربیت",
+    "en_sentence": "Good upbringing shapes future choices",
+    "fa_sentence": "تربیتِ خوب انتخاب‌های آینده را می‌سازد",
+    "en_meaning": "care and training in childhood"
+  },
+  {
+    "en_word": "family gathering",
+    "fa_word": "دورهمی خانوادگی",
+    "en_sentence": "Plan a family gathering soon",
+    "fa_sentence": "به‌زودی دورهمیِ خانوادگی برگزار کن",
+    "en_meaning": "meeting of family members"
+  },
+  {
+    "en_word": "extended family",
+    "fa_word": "فامیل دور",
+    "en_sentence": "Invite your extended family today",
+    "fa_sentence": "امروز فامیلِ دورت رو دعوت کن",
+    "en_meaning": "family beyond parents and children"
+  },
+  {
+    "en_word": "immediate family",
+    "fa_word": "خانوادهٔ نزدیک",
+    "en_sentence": "Support your immediate family first",
+    "fa_sentence": "اول خانوادهٔ نزدیکت را حمایت کن",
+    "en_meaning": "closest family members"
+  },
+  {
+    "en_word": "close",
+    "fa_word": "صمیمی/نزدیک",
+    "en_sentence": "They are close friends",
+    "fa_sentence": "آن‌ها دوستانِ صمیمی/نزدیک هستند",
+    "en_meaning": " near or intimate"
+  },
+  {
+    "en_word": "fond",
+    "fa_word": "علاقه‌مند",
+    "en_sentence": "He is fond of animals",
+    "fa_sentence": "او به حیوانات علاقه دارد",
+    "en_meaning": "liking something very much"
+  },
+  {
+    "en_word": "patient",
+    "fa_word": "صبور",
+    "en_sentence": "Stay patient with kids",
+    "fa_sentence": "با بچه‌ها صبور باش",
+    "en_meaning": "able to wait calmly"
+  },
+  {
+    "en_word": "rewarding",
+    "fa_word": "ارزشمند/پاداش‌دهنده",
+    "en_sentence": "Teaching is very rewarding",
+    "fa_sentence": "تدریس بسیار ارزشمند/پاداش‌دهنده است",
+    "en_meaning": "giving satisfaction or benefits"
+  },
+  {
+    "en_word": "task",
+    "fa_word": "وظیفه",
+    "en_sentence": "Do the task",
+    "fa_sentence": "وظیفه را انجام بده",
+    "en_meaning": "piece of work to do"
+  }
+]

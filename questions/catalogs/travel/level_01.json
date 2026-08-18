@@ -1,0 +1,149 @@
+[
+  {
+    "en_word": "plane",
+    "fa_word": "هواپیما",
+    "en_sentence": "Travel with the plane",
+    "fa_sentence": "با هواپیما سفر کن",
+    "en_meaning": "air vehicle with wings"
+  },
+  {
+    "en_word": "refund",
+    "fa_word": "بازپرداخت",
+    "en_sentence": "Get refund",
+    "fa_sentence": "بازپرداخت بگیر",
+    "en_meaning": "money returned"
+  },
+  {
+    "en_word": "penalty",
+    "fa_word": "جریمه",
+    "en_sentence": "Pay the penalty",
+    "fa_sentence": "جریمه رو پرداخت کن",
+    "en_meaning": "fee for breaking rule"
+  },
+  {
+    "en_word": "policy",
+    "fa_word": "سیاست",
+    "en_sentence": "Read the policy",
+    "fa_sentence": "سیاست بخوان",
+    "en_meaning": "set of booking rules"
+  },
+  {
+    "en_word": "security",
+    "fa_word": "امنیت",
+    "en_sentence": "Go to the security",
+    "fa_sentence": "به بخش امنیت برو",
+    "en_meaning": "safety check area"
+  },
+  {
+    "en_word": "luggage",
+    "fa_word": "چمدان",
+    "en_sentence": "Carry your luggage",
+    "fa_sentence": "چمدانت رو حمل کن",
+    "en_meaning": "bags for travel"
+  },
+  {
+    "en_word": "train",
+    "fa_word": "قطار",
+    "en_sentence": "Take the train",
+    "fa_sentence": "قطار سوار شو",
+    "en_meaning": "rail transport"
+  },
+  {
+    "en_word": "bus",
+    "fa_word": "اتوبوس",
+    "en_sentence": "Catch the bus",
+    "fa_sentence": "اتوبوس سوار شو",
+    "en_meaning": "road transport for many people"
+  },
+  {
+    "en_word": "downtown",
+    "fa_word": "مرکز شهر",
+    "en_sentence": "Go to the downtown",
+    "fa_sentence": "به مرکز شهر برو",
+    "en_meaning": "main city center"
+  },
+  {
+    "en_word": "intersection",
+    "fa_word": "تقاطع",
+    "en_sentence": "Cross the intersection",
+    "fa_sentence": "از تقاطع عبور کن",
+    "en_meaning": "place where streets meet"
+  },
+  {
+    "en_word": "roundabout",
+    "fa_word": "میدان",
+    "en_sentence": "Drive pass roundabout",
+    "fa_sentence": "از میدان رانندگی رد شو",
+    "en_meaning": "circle road system"
+  },
+  {
+    "en_word": "room",
+    "fa_word": "اتاق",
+    "en_sentence": "Check the room",
+    "fa_sentence": "اتاق رو بررسی کن",
+    "en_meaning": "space in a building"
+  },
+  {
+    "en_word": "schedule",
+    "fa_word": "برنامه زمانی",
+    "en_sentence": "Read the schedule",
+    "fa_sentence": "برنامه زمانی بخوان",
+    "en_meaning": "timetable of travel"
+  },
+  {
+    "en_word": "menu",
+    "fa_word": "منو",
+    "en_sentence": "Read the menu",
+    "fa_sentence": "منو رو بخوان",
+    "en_meaning": "list of food items"
+  },
+  {
+    "en_word": "drink",
+    "fa_word": "نوشیدنی",
+    "en_sentence": "Buy a drink",
+    "fa_sentence": "یک نوشیدنی بخر",
+    "en_meaning": "liquid to have"
+  },
+  {
+    "en_word": "resort",
+    "fa_word": "تفریحگاه",
+    "en_sentence": "Book a resort",
+    "fa_sentence": "یک تفریحگاه رزرو کن",
+    "en_meaning": "holiday hotel complex"
+  },
+  {
+    "en_word": "money",
+    "fa_word": "پول",
+    "en_sentence": "Change your money",
+    "fa_sentence": "پولت رو تبدیل کن",
+    "en_meaning": "currency for buying"
+  },
+  {
+    "en_word": "shop",
+    "fa_word": "فروشگاه",
+    "en_sentence": "Enter the shop",
+    "fa_sentence": "به فروشگاه برو",
+    "en_meaning": "place to buy items"
+  },
+  {
+    "en_word": "weight",
+    "fa_word": "وزن",
+    "en_sentence": "Check the weight",
+    "fa_sentence": "وزن بررسی کن",
+    "en_meaning": "heaviness of bag"
+  },
+  {
+    "en_word": "overweight",
+    "fa_word": "اضافه‌وزن",
+    "en_sentence": "Pay the overweight",
+    "fa_sentence": "اضافه‌وزن پرداخت کن",
+    "en_meaning": "too heavy luggage"
+  },
+  {
+    "en_word": "tunnel",
+    "fa_word": "تونل",
+    "en_sentence": "Pass the tunnel",
+    "fa_sentence": "از تونل عبور کن",
+    "en_meaning": "underground road"
+  }
+]
